@@ -1,12 +1,8 @@
 def solution(arr, n):
-    if len(arr) % 2 ==0: #짝수
-        for i in range(len(arr)):
-            if i%2!=0:
-                arr[i] +=n
-    else: #홀수
-        for i in range(len(arr)):
-            if i%2==0:
-                arr[i] +=n     
+    start = 1 if len(arr) %2==0 else 0
+    
+    for i in range(start, len(arr), 2):
+        arr[i] += n
                 
         
     return arr
